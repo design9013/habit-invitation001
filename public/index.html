@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>모바일 청첩장</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main id="app">
+      <section id="loading" class="card">불러오는 중...</section>
+    </main>
+
+    <template id="expired-template">
+      <section class="frame frame-top card center">
+        <h1>청첩장 기간이 종료되었습니다</h1>
+        <p>초대 링크의 유효기간(90일)이 지나 확인이 불가능합니다.</p>
+      </section>
+    </template>
+
+    <template id="invite-template">
+      <section class="frame frame-top card hero">
+        <h1 id="heroTitle"></h1>
+        <p id="heroSubtitle"></p>
+      </section>
+
+      <section class="frame frame-middle card section">
+        <h2>결혼 정보</h2>
+        <p id="weddingInfo"></p>
+      </section>
+
+      <section class="frame frame-middle card section">
+        <h2 id="greetingTitle"></h2>
+        <p id="greetingText" class="multiline"></p>
+      </section>
+
+      <section class="frame frame-middle card section">
+        <h2>양가 정보</h2>
+        <p id="familyInfo"></p>
+      </section>
+
+      <section class="frame frame-middle card section">
+        <h2>갤러리</h2>
+        <div id="gallery" class="gallery"></div>
+      </section>
+
+      <section class="frame frame-middle card section">
+        <h2>예식일</h2>
+        <p id="weddingDate"></p>
+      </section>
+
+      <section class="frame frame-middle card section">
+        <h2>지도</h2>
+        <a id="mapLink" target="_blank" rel="noreferrer noopener">지도 열기</a>
+        <p id="address"></p>
+      </section>
+
+      <section class="frame frame-middle card section">
+        <h2>오시는 길</h2>
+        <p id="directionsText" class="multiline"></p>
+      </section>
+
+      <section class="frame frame-middle card section">
+        <h2>마음 전하실 곳</h2>
+        <div id="accounts"></div>
+      </section>
+
+      <section class="frame frame-middle card section">
+        <h2>방명록</h2>
+        <form id="guestbookForm" class="guestbook-form">
+          <input name="name" placeholder="이름" maxlength="30" required />
+          <input name="password" type="password" placeholder="삭제 비밀번호" maxlength="30" required />
+          <textarea name="message" placeholder="축하 메시지" maxlength="300" required></textarea>
+          <button type="submit">메시지 남기기</button>
+        </form>
+        <p id="guestbookNotice" class="notice"></p>
+        <ul id="guestbookList" class="guestbook-list"></ul>
+      </section>
+
+      <section class="frame frame-bottom card section">
+        <h2>배경음악</h2>
+        <button id="musicToggle" type="button">음악 재생</button>
+      </section>
+
+      <div id="photoModal" class="modal hidden">
+        <button id="modalClose" class="modal-close">닫기</button>
+        <img id="modalImage" alt="확대 이미지" />
+      </div>
+    </template>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

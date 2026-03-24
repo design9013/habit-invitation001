@@ -1,0 +1,135 @@
+:root {
+  --bg: #fef9f6;
+  --text: #503e44;
+  --accent: #b7657c;
+  --card-max: 680px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+#app {
+  min-height: 100vh;
+  padding: 16px 12px 40px;
+}
+
+.card {
+  width: min(100%, var(--card-max));
+  margin: 0 auto 14px;
+  border-radius: 24px;
+  padding: 20px;
+  box-shadow: 0 6px 18px rgba(122, 90, 99, 0.09);
+}
+
+.frame-top {
+  background: #fff url('/assets/frames/top-frame.svg') center/cover no-repeat;
+  min-height: 280px;
+}
+
+.frame-middle {
+  background: #fff url('/assets/frames/middle-frame.svg') center/cover no-repeat;
+}
+
+.frame-bottom {
+  background: #fff url('/assets/frames/bottom-frame.svg') center/cover no-repeat;
+  min-height: 220px;
+}
+
+.hero {
+  display: grid;
+  place-content: center;
+  text-align: center;
+}
+
+.section h2 { margin: 0 0 12px; color: var(--accent); }
+.multiline { white-space: pre-line; line-height: 1.7; }
+.center { text-align: center; padding-top: 80px; }
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.gallery img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.account-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.82);
+  border-radius: 12px;
+  padding: 10px;
+  margin-bottom: 8px;
+}
+
+button {
+  border: 0;
+  border-radius: 10px;
+  background: var(--accent);
+  color: white;
+  padding: 10px 12px;
+}
+
+.guestbook-form input,
+.guestbook-form textarea {
+  width: 100%;
+  margin-bottom: 8px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+.guestbook-list {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+}
+
+.guestbook-item {
+  background: rgba(255, 255, 255, 0.86);
+  border-radius: 10px;
+  padding: 10px;
+  margin-bottom: 8px;
+}
+
+.notice { min-height: 20px; color: #8b3a56; }
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+
+.modal img {
+  width: min(100%, 760px);
+  border-radius: 10px;
+}
+
+.modal-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+}
+
+.hidden { display: none; }
+
+@media (min-width: 768px) {
+  #app { padding-top: 24px; }
+  .card { padding: 24px; }
+}

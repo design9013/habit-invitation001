@@ -1,0 +1,48 @@
+{
+  "invites": [
+    {
+      "slug": "minji-junho",
+      "createdAt": "2026-04-01",
+      "expiresAt": "2026-06-30",
+      "groomName": "신랑 이름",
+      "brideName": "신부 이름",
+      "groomParents": "OO의 아들",
+      "brideParents": "OO의 딸",
+      "heroTitle": "MINJI ♥ JUNHO",
+      "heroSubtitle": "우리의 시작을 함께 축복해 주세요",
+      "greetingTitle": "소중한 분들을 초대합니다",
+      "greetingText": "오랜 기다림 끝에 두 사람이 한 가정을 이루게 되었습니다.\n귀한 걸음으로 오셔서 축복해 주시면 감사하겠습니다.",
+      "weddingDate": "2026년 5월 17일 일요일 오후 1시",
+      "weddingVenue": "아름다운웨딩홀 3층 그레이스홀",
+      "address": "서울시 강남구 예시로 100",
+      "mapLink": "https://map.kakao.com/",
+      "directionsText": "지하철 2호선 예시역 3번 출구 도보 5분\n주차는 건물 지하주차장을 이용해 주세요.",
+      "musicEnabled": true,
+      "musicFile": "/assets/music/sample.mp3",
+      "photoZoomEnabled": true,
+      "galleryImages": [
+        "/assets/gallery/photo-1.svg",
+        "/assets/gallery/photo-2.svg",
+        "/assets/gallery/photo-3.svg"
+      ],
+      "accounts": {
+        "groom": [
+          {
+            "label": "신랑",
+            "bank": "국민은행",
+            "holder": "신랑 이름",
+            "number": "111111-11-111111"
+          }
+        ],
+        "bride": [
+          {
+            "label": "신부",
+            "bank": "신한은행",
+            "holder": "신부 이름",
+            "number": "222-222-222222"
+          }
+        ]
+      }
+    }
+  ]
+}

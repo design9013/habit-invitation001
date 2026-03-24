@@ -1,0 +1,5 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='900' viewBox='0 0 1200 900'>
+<rect width='1200' height='900' fill='#f7e7e2'/>
+<circle cx='600' cy='450' r='220' fill='#e7c4bc'/>
+<text x='600' y='470' text-anchor='middle' font-size='64' fill='#9e6d7d' font-family='serif'>PHOTO 1</text>
+</svg>

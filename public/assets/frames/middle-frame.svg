@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="380" viewBox="0 0 800 380">
+  <rect width="800" height="380" fill="#fff7f4"/>
+  <rect x="24" y="12" width="752" height="356" rx="22" fill="none" stroke="#e3b7ad" stroke-width="4"/>
+  <text x="400" y="200" text-anchor="middle" font-size="30" fill="#b7776a" font-family="serif">MIDDLE FRAME (REPEAT)</text>
+</svg>
